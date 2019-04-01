@@ -1,0 +1,3 @@
+Voor het individuele project ga ik een uur-registratiesysteem maken. In dit programma kan een manager in het bedrijf accounts aanmaken voor collega’s. De collega’s kunnen dan aan een project gekoppeld worden, en in/uitklokken als ze aan dit project werken. Management kan ook projecten aanmaken, dit kunnen interne projecten zijn maar ook projecten vanuit andere bedrijven. Als een project van een ander bedrijf is dan moet er ook de mogelijkheid zijn om facturen te maken, en deze door te mailen. 
+
+Als er nog tijd overblijft zouden er nog salarisstroken gemaakt kunnen worden, medewerkers die vrij kunnen vragen, een chat systeem binnen een project zodat iedereen dingen kan noteren. 
